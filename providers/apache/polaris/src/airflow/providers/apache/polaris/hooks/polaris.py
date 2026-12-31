@@ -95,8 +95,8 @@ from airflow.providers.apache.polaris.exceptions import (
 from airflow.providers.common.compat.sdk import (
     AirflowOptionalProviderFeatureException,
     BaseHook,
-    mask_secret,
 )
+from airflow.sdk.log import mask_secret
 
 if TYPE_CHECKING:
     from collections.abc import Callable, Sequence
