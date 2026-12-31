@@ -58,7 +58,7 @@ Requirements
 PIP package                                 Version required
 ==========================================  ==================
 ``apache-airflow``                          ``>=3.1.1``
-``apache-airflow-providers-common-compat``  ``>=1.22.0``
+``apache-airflow-providers-common-compat``  ``>=1.12.0``
 ``apache-polaris``                          ``>=1.9.0``
 ==========================================  ==================
 
